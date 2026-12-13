@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090a0d">
+<title>MONTÉRAN — Maison de Luxe</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="announcement">MONTÉRAN — L’ART DE LA PERFORMANCE ET DU RAFFINEMENT</div>
+<header class="site-header">
+  <a class="brand" href="index.html"><span class="brand-mark">M</span><span><b>MONTÉRAN</b><small>MAISON DE LUXE</small></span></a>
+  <button class="menu-toggle" aria-label="Abrir menu">☰</button>
+  <nav id="main-nav"><a href="#colecoes">COLEÇÕES</a><a href="#masculino">MASCULINO</a><a href="#feminino">FEMININO</a><a href="#petit">PETIT MONDE</a><a href="#maison">A MAISON</a></nav>
+  <div class="header-actions"><button id="search-toggle" aria-label="Buscar">⌕</button><button id="cart-open" aria-label="Carrinho">BAG <span id="cart-count">0</span></button></div>
+</header>
+<main>
+<section class="hero">
+ <div class="hero-copy"><p class="eyebrow">MAISON DE PARFUMERIE · ESPAGNE</p><h1>Uma assinatura.<br><em>Uma presença.</em></h1><p>Fragrâncias que traduzem personalidade, movimento e elegância em cada detalhe.</p><a class="button button-light" href="#colecoes">EXPLORAR A MAISON</a></div>
+ <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="hero-bottle"><span>M</span></div><div class="hero-caption">COLLECTION<br><b>01 / MONTÉRAN</b></div></div>
+</section>
+<section class="intro" id="maison"><p class="eyebrow">L’ESPRIT MONTÉRAN</p><h2>O luxo está naquilo<br>que permanece.</h2><p>Uma maison criada para quem transforma cada chegada em uma declaração. Matérias-primas selecionadas, composição autoral e uma estética inspirada no universo da alta performance.</p></section>
+<section class="collections" id="colecoes"><div class="section-heading"><div><p class="eyebrow">DÉCOUVRIR</p><h2>Nossas coleções</h2></div><span>01 — 04</span></div>
+ <div class="collection-grid">
+  <a class="collection-card card-men" id="masculino" href="#produtos" data-category="Masculino"><span>01 / POUR LUI</span><h3>Masculino</h3><b>EXPLORAR ↗</b></a>
+  <a class="collection-card card-women" id="feminino" href="#produtos" data-category="Feminino"><span>02 / POUR ELLE</span><h3>Feminino</h3><b>EXPLORAR ↗</b></a>
+  <a class="collection-card card-kids" id="petit" href="#produtos" data-category="Petit Monde"><span>03 / PETIT MONDE</span><h3>Pequenos<br>grandes mundos</h3><b>EXPLORAR ↗</b></a>
+  <a class="collection-card card-accessories" href="#produtos" data-category="Acessórios"><span>04 / OBJETS</span><h3>Acessórios</h3><b>EXPLORAR ↗</b></a>
+ </div>
+</section>
+<section class="products" id="produtos"><div class="section-heading"><div><p class="eyebrow">SÉLECTION DE LA MAISON</p><h2>Peças em destaque</h2></div><select id="category-filter"><option value="Todos">Todas as categorias</option><option>Masculino</option><option>Feminino</option><option>Petit Monde</option><option>Acessórios</option></select></div><div id="product-grid" class="product-grid"></div></section>
+<section class="manifesto"><p class="eyebrow">BEYOND THE ORDINARY</p><h2>O movimento é constante.<br><em>A essência é eterna.</em></h2></section>
+</main>
+<footer><a class="brand" href="#"><span class="brand-mark">M</span><span><b>MONTÉRAN</b><small>MAISON DE LUXE</small></span></a><p>© 2026 MONTÉRAN — MAISON DE LUXE. Projeto fictício de roleplay.</p><a href="admin.html">ACESSO ADMINISTRATIVO</a></footer>
+<div class="drawer-backdrop" id="drawer-backdrop"></div><aside class="cart-drawer" id="cart-drawer"><button class="close" id="cart-close">×</button><p class="eyebrow">VOTRE SÉLECTION</p><h2>Sua sacola</h2><div id="cart-items"></div><div class="cart-total"><span>Total ilustrativo</span><b id="cart-total">R$ 0,00</b></div><button class="button button-light full" id="checkout">FINALIZAR PEDIDO</button><small>Experiência fictícia de RP. Nenhuma cobrança real é realizada.</small></aside>
+<div class="modal" id="checkout-modal"><div class="modal-box"><button class="close" id="checkout-close">×</button><p class="eyebrow">COMMANDE RP</p><h2>Finalização fictícia</h2><p>Esta loja faz parte de um roleplay. Nenhum pagamento ou cobrança real será processado.</p><label>Nome para o pedido<input id="buyer-name" placeholder="Seu nome"></label><label>Chave Pix fictícia<input value="A definir pelo administrador" disabled></label><button class="button button-light full" id="place-order">GERAR PEDIDO FICTÍCIO</button><div id="order-result"></div></div></div>
+<script src="assets/app.js"></script>
+</body></html>
